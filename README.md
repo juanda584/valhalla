@@ -34,15 +34,15 @@ El proyecto busca ofrecer una experiencia visual moderna, accesible y adaptable 
 
 ### Versión móvil (375px)
 
-[![alt text](image.png)]
+![alt text](assets/img/mobil.png)
 
 ### Versión escritorio (1440px)
 
-[![alt text](image-1.png)]
+![alt text](assets/img/image-1.png)
 
 ### Validación W3C
 
-[![alt text](image-2.png)]
+![alt text](assets/img/image-2.png)
 
 ## Decisiones técnicas
 

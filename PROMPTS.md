@@ -4,3 +4,7 @@ Le otorgue conetexto a la ia para tener la capacidad de entender mejor el ejerci
 ## Ayuda con estilos de contenido
 
 le pedi ayuda a la IA para que me ayudara a organizar mi diseño deacuerdo a las necesidades que queiro, es decir, quiero una pagina que sea visualmente atarctiva sin afectar las normas prestablecidas para que el contenido sea legible.
+
+## Ayuda menu hamburguesa 
+
+le pedi ayuda a la IA para hacer un menu de hamburguesa reposnivo, fomente mis bases y modifique el header completamente
