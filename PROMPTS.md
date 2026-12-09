@@ -8,3 +8,7 @@ le pedi ayuda a la IA para que me ayudara a organizar mi diseño deacuerdo a las
 ## Ayuda menu hamburguesa 
 
 le pedi ayuda a la IA para hacer un menu de hamburguesa reposnivo, fomente mis bases y modifique el header completamente
+
+## ayuda paleta de colores
+
+modifique la paleta de colores por que puse a analziar el codigo a la IA y me dijo que segun el contexto (el pdf) la eplate de colores estaba mal diseñada y me sugerio crear para als tarjetas variables apra evitar ser repetitivos

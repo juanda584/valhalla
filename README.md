@@ -61,7 +61,7 @@ Se implementó un enfoque mobile-first para garantizar que la página funcione c
 ## Plus realizados
 
 - **Bootstrap 5.3.3:** [Describir la implementación de la sección de precios].
-- **Inteligencia artificial:** [Indicar si se utilizó y para qué].
+- **Inteligencia artificial:** la utilize para conocimiento en general o cosas que no recordaba, tambien en el apartado promt adjunte lo que especificamente le pedi con problemas reales que tenia a la hora de realizar la pagina.
 
 ## Uso de inteligencia artificial
 
