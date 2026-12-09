@@ -1,0 +1,83 @@
+:root {
+
+    /* Colores */
+    --color-bg: #0D121C;
+    --color-surface: #1C2333;
+    --color-footer: #1E293B;
+
+    --color-accent: #FF7A1A;
+
+    --color-text: #FFFFFF;
+    --color-muted: #8A93A6;
+
+    --color-on-accent: #0D121C;
+    --color-error: #FF6B6B;
+
+    /* Tipografía */
+    --font-primary: 'Inter', sans-serif;
+
+    /* Bordes */
+    --radius-pill: 999px;
+    --radius-card: 24px;
+
+}
+
+.site-header {
+    width: 100%;
+    padding: 25px 5%;
+    background-color: var(--color-bg);
+}
+
+.site-header__container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*LOGO*/
+
+.site-logo {
+    color: var(--color-text);
+    font-family: var(--font-primary);
+    font-size: 24px;
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+.site-logo span {
+    color: var(--color-accent);
+}
+
+/*NAVEGACIÓN*/
+
+.site-nav__list {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-nav__list a {
+    color: var(--color-muted);
+
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+/*HOVER*/
+
+.site-nav__list a:hover {
+    color: var(--color-accent);
+}
