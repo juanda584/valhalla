@@ -11,4 +11,8 @@ le pedi ayuda a la IA para hacer un menu de hamburguesa reposnivo, fomente mis b
 
 ## ayuda paleta de colores
 
-modifique la paleta de colores por que puse a analziar el codigo a la IA y me dijo que segun el contexto (el pdf) la eplate de colores estaba mal diseñada y me sugerio crear para als tarjetas variables apra evitar ser repetitivos
+modifique la paleta de colores por que puse a analziar el codigo a la IA y me dijo que segun el contexto (el pdf) la eplate de colores estaba mal diseñada y me sugerio crear para als tarjetas variables para evitar ser repetitivos
+
+## optimizacion
+
+le pregunte a la IA que podria optimizar de mi codigo y que cosas podria mejorar para que el codigo sea mas legible, aparte de eso, le pdi ayuda con tarjetas, texto, indentacion repetitiva para que me ayudara a identificarlos y corregirlos sin tener que ir un por uno de los leemntos hijos y padres
