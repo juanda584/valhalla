@@ -1,2 +1,6 @@
 ## Contexto
 Le otorgue conetexto a la ia para tener la capacidad de entender mejor el ejercicio y decidir como aprovechar el teimpo lo mejor posible para construir vallhalla
+
+## Ayuda con estilos de contenido
+
+le pedi ayuda a la IA para que me ayudara a organizar mi diseño deacuerdo a las necesidades que queiro, es decir, quiero una pagina que sea visualmente atarctiva sin afectar las normas prestablecidas para que el contenido sea legible.

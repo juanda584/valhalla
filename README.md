@@ -27,22 +27,22 @@ El proyecto busca ofrecer una experiencia visual moderna, accesible y adaptable 
 
 ## Enlaces del proyecto
 
-- **Repositorio:** [Agregar enlace de GitHub]
-- **Sitio web:** [Agregar enlace de GitHub Pages]
+- **Repositorio:** [https://github.com/juanda584/valhalla.git]
+- **Sitio web:** [https://juanda584.github.io/valhalla/]
 
 ## Capturas de pantalla
 
 ### Versión móvil (375px)
 
-[Pendiente de agregar captura]
+[![alt text](image.png)]
 
 ### Versión escritorio (1440px)
 
-[Pendiente de agregar captura]
+[![alt text](image-1.png)]
 
 ### Validación W3C
 
-[Pendiente de agregar captura]
+[![alt text](image-2.png)]
 
 ## Decisiones técnicas
 

@@ -18,49 +18,163 @@
 
 <body data-build="r1107">
     <div class="kx-shell-07">
- <header class="site-header" id="home">
+       <header class="site-header" id="home">
 
-        <div class="site-header__container">
+    <div class="site-header__container">
 
-            <!-- Logo -->
-            <a href="#home" class="site-logo">
-                Vortiq<span>Systems</span>
-            </a>
+        <!-- LOGO -->
+        <a href="#home" class="site-logo">
+            Vortiq<span>Systems</span>
+        </a>
 
-            <!-- Navegación -->
-            <nav class="site-nav" aria-label="Navegación principal">
+        <!-- CONTROL DEL MENU MOBILE -->
+        <input
+            type="checkbox"
+            id="menu-toggle"
+            class="menu-toggle"
+        >
 
-                <ul class="site-nav__list">
+        <label for="menu-toggle" class="menu-button" aria-label="Abrir o cerrar menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
 
-                    <li>
-                        <a href="#home">Inicio</a>
-                    </li>
+        <!-- NAVEGACION -->
+        <nav class="site-nav" aria-label="Navegación principal">
 
-                    <li>
-                        <a href="#about">Nosotros</a>
-                    </li>
+            <ul class="site-nav__list">
 
-                    <li>
-                        <a href="#services">Servicios</a>
-                    </li>
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#faq">Preguntas</a></li>
+                <li><a href="#testimonials">Testimonios</a></li>
 
-                    <li>
-                        <a href="#faq">Preguntas</a>
-                    </li>
+            </ul>
 
-                    <li>
-                        <a href="#testimonials">Testimonios</a>
-                    </li>
+        </nav>
 
-                </ul>
+    </div>
 
-            </nav>
+</header>
+    </div>
+
+<main>
+
+    <section class="hero" id="hero">
+
+        <div class="hero__container">
+
+            <div class="hero__content">
+
+                <span class="hero__eyebrow">
+                    <span class="hero__indicator"></span>
+                    SOFTWARE QUALITY & SECURITY
+                </span>
+
+                <h1 class="hero__title-accent">
+                    <span>Soluciones inteligentes</span>
+                    <span class="hero__title-white">para hacer crecer tu negocio en línea</span>
+                    <span class="hero__dot">.</span>
+                </h1>
+
+                <p class="hero__description">
+                    Auditamos tu código, detectamos riesgos antes de que
+                    lleguen a producción y te ayudamos a lanzar software confiable.
+                </p>
+
+                <form class="hero__form">
+
+                    <label for="hero-email" class="visually-hidden">
+                        Correo electrónico
+                    </label>
+
+                    <input
+                        type="email"
+                        id="hero-email"
+                        name="email"
+                        placeholder="Tu correo electrónico"
+                        required
+                    >
+
+                    <button type="submit">
+                        Suscribirme <span aria-hidden="true">↗</span>
+                    </button>
+
+                </form>
+
+                <span class="hero__note">
+                    AUDITORÍA · SEGURIDAD · CONFIANZA
+                </span>
+
+            </div>
+
+            <div class="hero__visual" aria-hidden="true">
+
+                <div class="hero__visual-top">
+                    <span>VORTIQ / SYSTEMS</span>
+                    <span>01 — 03</span>
+                </div>
+
+                <div class="hero__visual-main">
+
+                    <span class="hero__visual-label">
+                        SECURITY ANALYSIS
+                    </span>
+
+                    <div class="hero__visual-icon">
+                        V
+                    </div>
+
+                    <div class="hero__visual-status">
+                        <span></span>
+                        SYSTEM MONITORING
+                    </div>
+
+                    <div class="hero__code">
+
+                        <div>
+                            <span>01</span>
+                            <span>const system = "secure";</span>
+                        </div>
+
+                        <div>
+                            <span>02</span>
+                            <span>audit(code);</span>
+                        </div>
+
+                        <div>
+                            <span>03</span>
+                            <span>detectRisks();</span>
+                        </div>
+
+                        <div>
+                            <span>04</span>
+                            <span>deploy(true);</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="hero__visual-bottom">
+                    <span>PRECISION IS SECURITY.</span>
+                    <span>V.2026</span>
+                </div>
+
+            </div>
 
         </div>
 
-    </header>
+        <div class="hero__index">
+            <span>SCROLL TO EXPLORE</span>
+            <span>↓</span>
+        </div>
 
-    </div>
+    </section>
+
+</main>
 </body>
 
 </html>

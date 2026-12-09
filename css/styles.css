@@ -1,6 +1,5 @@
 :root {
 
-    /* Colores */
     --color-bg: #0D121C;
     --color-surface: #1C2333;
     --color-footer: #1E293B;
@@ -13,10 +12,8 @@
     --color-on-accent: #0D121C;
     --color-error: #FF6B6B;
 
-    /* Tipografía */
     --font-primary: 'Inter', sans-serif;
 
-    /* Bordes */
     --radius-pill: 999px;
     --radius-card: 24px;
 
@@ -37,7 +34,6 @@
     align-items: center;
 }
 
-/*LOGO*/
 
 .site-logo {
     color: var(--color-text);
@@ -52,7 +48,6 @@
     color: var(--color-accent);
 }
 
-/*NAVEGACIÓN*/
 
 .site-nav__list {
     display: flex;
@@ -76,8 +71,450 @@
     transition: color 0.3s ease;
 }
 
-/*HOVER*/
 
 .site-nav__list a:hover {
     color: var(--color-accent);
+}
+
+
+.hero {
+    position: relative;
+    min-height: 650px;
+    padding: 100px 7% 120px;
+
+    display: flex;
+    align-items: center;
+
+    background-color: var(--color-bg);
+    overflow: hidden;
+}
+
+
+.hero__container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 70px;
+}
+
+
+.hero__content {
+    position: relative;
+    z-index: 2;
+}
+
+
+.hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 30px;
+
+    color: var(--color-muted);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+
+.hero__indicator {
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+    background-color: var(--color-accent);
+}
+
+
+.hero__title-accent {
+    color: var(--color-accent);
+}
+
+.hero__title-white {
+    color: var(--color-text);
+}
+
+.hero__dot {
+    color: var(--color-accent);
+}
+
+.hero__description {
+    max-width: 480px;
+
+    color: var(--color-muted);
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    margin-bottom: 35px;
+}
+
+
+.hero__form {
+    max-width: 490px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 6px;
+
+    border: 1px solid #303849;
+    border-radius: 8px;
+
+    background-color: #151C29;
+}
+
+
+.hero__form input {
+    flex: 1;
+    min-width: 0;
+
+    padding: 14px;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: var(--color-text);
+    font-family: var(--font-primary);
+    font-size: 13px;
+}
+
+.hero__form input::placeholder {
+    color: var(--color-muted);
+}
+
+
+.hero__form button {
+    padding: 14px 20px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+.hero__form button:hover {
+    background-color: #FF9345;
+}
+
+.hero__form button span {
+    margin-left: 8px;
+}
+
+/* TEXTO INFERIOR */
+
+.hero__note {
+    display: block;
+
+    margin-top: 20px;
+
+    color: var(--color-muted);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+/*VISUAL*/
+
+.hero__visual {
+    position: relative;
+
+    width: 100%;
+    max-width: 440px;
+
+    margin: 0 auto;
+
+    padding: 20px;
+
+    border: 1px solid #303849;
+    background-color: #151C29;
+
+    transform: rotate(2deg);
+}
+
+/* PARTE SUPERIOR */
+
+.hero__visual-top,
+.hero__visual-bottom {
+    display: flex;
+    justify-content: space-between;
+
+    color: var(--color-muted);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.hero__visual-top {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #303849;
+}
+
+/* CUERPO VISUAL */
+
+.hero__visual-main {
+    position: relative;
+    padding: 35px 10px;
+}
+
+.hero__visual-label {
+    color: var(--color-accent);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* IDENTIDAD GRÁFICA */
+
+.hero__visual-icon {
+    width: 100px;
+    height: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 35px auto;
+
+    border: 1px solid var(--color-accent);
+    border-radius: 50%;
+
+    color: var(--color-accent);
+    font-size: 55px;
+    font-weight: 700;
+
+    box-shadow: 0 0 45px rgba(255, 122, 26, 0.12);
+}
+
+/* ESTADO DEL SISTEMA */
+
+.hero__visual-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 25px;
+
+    color: var(--color-text);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.hero__visual-status span {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+    background-color: var(--color-accent);
+}
+
+/* BLOQUE DE CÓDIGO */
+
+.hero__code {
+    padding: 18px;
+
+    background-color: #0D121C;
+    border: 1px solid #303849;
+}
+
+.hero__code div {
+    display: flex;
+    gap: 20px;
+
+    margin: 8px 0;
+
+    font-family: monospace;
+    font-size: 11px;
+}
+
+.hero__code div span:first-child {
+    color: var(--color-muted);
+}
+
+.hero__code div span:last-child {
+    color: var(--color-accent);
+}
+
+/* PARTE INFERIOR */
+
+.hero__visual-bottom {
+    padding-top: 20px;
+    border-top: 1px solid #303849;
+}
+
+/* INDICADOR INFERIOR */
+
+.hero__index {
+    position: absolute;
+    bottom: 35px;
+    left: 7%;
+
+    display: flex;
+    gap: 15px;
+
+    color: var(--color-muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* ACCESIBILIDAD */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ==============================
+   MENU HAMBURGUESA
+================================= */
+
+/* Ocultar checkbox */
+.menu-toggle {
+    display: none;
+}
+
+/* Botón hamburguesa */
+.menu-button {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+
+    cursor: pointer;
+}
+
+.menu-button span {
+    width: 25px;
+    height: 2px;
+
+    background-color: var(--color-accent);
+
+    transition: 0.3s;
+}
+
+/* ==============================
+   RESPONSIVE
+================================= */
+
+/* TABLETS Y PANTALLAS MEDIANAS */
+@media (max-width: 913px) {
+
+    /* MENÚ HAMBURGUESA */
+    .site-header__container {
+        position: relative;
+    }
+
+    .menu-button {
+        display: flex;
+    }
+
+    .site-nav {
+        display: none;
+        position: absolute;
+        top: calc(100% + 20px);
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        background-color: var(--color-surface);
+        border: 1px solid #303849;
+        border-radius: 12px;
+        z-index: 100;
+    }
+
+    .site-nav__list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .site-nav__list a {
+        font-size: 15px;
+    }
+
+    .menu-toggle:checked ~ .site-nav {
+        display: block;
+    }
+
+    /* HERO */
+    .hero__container {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .hero__content {
+        width: 100%;
+        max-width: 700px;
+        min-width: 0;
+    }
+
+    .hero__visual {
+        width: 100%;
+        max-width: 500px;
+        min-width: 0;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+}
+
+
+/* CELULARES */
+@media (max-width: 480px) {
+
+    .site-header {
+        padding: 20px 5%;
+    }
+
+    .hero {
+        padding: 60px 5%;
+    }
+
+    /* FORMULARIO */
+    .hero__form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero__form input,
+    .hero__form button {
+        width: 100%;
+    }
+
+    /* TARJETA VISUAL */
+    .hero__visual {
+        padding: 14px;
+    }
+
+    .hero__code div {
+        font-size: 10px;
+        gap: 12px;
+    }
+
+    /* TEXTOS */
+    .hero__title-accent {
+        font-size: clamp(34px, 10vw, 44px);
+    }
+
+    .hero__description {
+        font-size: 14px;
+    }
 }
