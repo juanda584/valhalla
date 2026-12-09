@@ -1,6 +1,4 @@
-/* ========================================
-   1. VARIABLES
-======================================== */
+/*VARIABLES GLOBALES*/
 
 :root {
 
@@ -32,9 +30,7 @@
 }
 
 
-/* ========================================
-   2. ESTILOS GENERALES
-======================================== */
+/*ESTILOS GLOBALES*/
 
 * {
     box-sizing: border-box;
@@ -74,9 +70,7 @@ body {
 }
 
 
-/* ========================================
-   3. HEADER
-======================================== */
+/*HEADER*/
 
 .site-header {
     width: 100%;
@@ -128,9 +122,7 @@ body {
 }
 
 
-/* ========================================
-   4. MENÚ HAMBURGUESA
-======================================== */
+/*Menu HAMBURGUESA*/
 
 .menu-toggle {
     display: none;
@@ -151,9 +143,7 @@ body {
 }
 
 
-/* ========================================
-   5. HERO
-======================================== */
+/*HERO*/
 
 .hero {
     position: relative;
@@ -390,9 +380,7 @@ body {
 }
 
 
-/* ========================================
-   6. NOSOTROS
-======================================== */
+/*NOSOTROS*/
 
 .about-section {
     width: 100%;
@@ -471,9 +459,7 @@ body {
 }
 
 
-/* ========================================
-   7. SERVICIOS
-======================================== */
+/*SERVICIOS*/
 
 .services-section {
     width: 100%;
@@ -566,9 +552,7 @@ body {
 }
 
 
-/* ========================================
-   8. PREGUNTAS FRECUENTES
-======================================== */
+/*PREGUNTAS FRECUENTES*/
 
 .faq-section {
     width: 100%;
@@ -683,9 +667,7 @@ body {
 }
 
 
-/* ========================================
-   9. BOLETÍN
-======================================== */
+/* BOLETÍN */
 
 .newsletter-card {
     padding: 40px;
@@ -765,9 +747,7 @@ body {
 }
 
 
-/* ========================================
-   10. TESTIMONIOS
-======================================== */
+/*TESTIMONIOS*/
 
 .testimonials-section {
     width: 100%;
@@ -889,10 +869,276 @@ body {
     font-size: 12px;
 }
 
+/*FOOTER*/
+.site-footer {
+    width: 100%;
+    padding: 35px 5%;
+    background-color: var(--color-footer);
+    border-top: 1px solid var(--color-border);
+}
+
+.site-footer__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* COPYRIGHT */
+
+.site-footer__copyright {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* ENLACES */
+
+.site-footer__nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.site-footer__nav a {
+    color: var(--color-muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.site-footer__nav a:hover {
+    color: var(--color-accent);
+}
+
+/* VOLVER ARRIBA */
+
+.site-footer__top {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-text);
+    font-size: 13px;
+    font-weight: var(--font-semibold);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.site-footer__top span {
+    color: var(--color-accent);
+    font-size: 18px;
+}
+
+.site-footer__top:hover {
+    color: var(--color-accent);
+}
+
 
 /* ========================================
-   11. RESPONSIVE
+   FOOTER RESPONSIVE
 ======================================== */
+
+@media (max-width: 800px) {
+
+    .site-footer__container {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .site-footer__nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .site-footer {
+        padding: 35px 18px;
+    }
+
+    .site-footer__copyright {
+        font-size: 11px;
+    }
+
+    .site-footer__nav {
+        gap: 15px;
+    }
+
+    .site-footer__nav a {
+        font-size: 12px;
+    }
+
+}
+
+/* ========================================
+   8. PRECIOS - BOOTSTRAP
+======================================== */
+
+#pricing {
+    /* Variables de Bootstrap limitadas a esta sección */
+    --bs-body-bg: var(--color-bg);
+    --bs-body-color: var(--color-text);
+    --bs-body-font-family: var(--font-primary);
+
+    --bs-card-bg: var(--color-surface);
+    --bs-card-color: var(--color-text);
+    --bs-card-border-color: var(--color-border);
+
+    --bs-list-group-bg: var(--color-surface);
+    --bs-list-group-color: var(--color-muted);
+    --bs-list-group-border-color: var(--color-border);
+
+    --bs-btn-bg: var(--color-accent);
+    --bs-btn-color: var(--color-on-accent);
+    --bs-btn-border-color: var(--color-accent);
+
+    background-color: var(--color-bg);
+}
+
+
+/* ENCABEZADO */
+
+.pricing-label {
+    color: var(--color-accent);
+    font-size: 12px;
+    font-weight: var(--font-bold);
+    letter-spacing: 3px;
+}
+
+.pricing-title {
+    color: var(--color-text);
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.2;
+}
+
+.pricing-title span {
+    color: var(--color-accent);
+}
+
+.pricing-description {
+    max-width: 650px;
+    color: var(--color-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* TARJETAS */
+
+.pricing-card {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--color-accent);
+}
+
+.pricing-card--featured {
+    border-color: var(--color-accent);
+}
+
+
+/* NOMBRES DE PLANES */
+
+.pricing-plan-name {
+    color: var(--color-text);
+    font-size: 24px;
+}
+
+.pricing-plan-description {
+    min-height: 55px;
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* PRECIOS */
+
+.pricing-price {
+    color: var(--color-accent);
+    font-size: 30px;
+}
+
+.pricing-price span {
+    color: var(--color-muted);
+    font-size: 13px;
+    font-weight: var(--font-regular);
+}
+
+.pricing-price--custom {
+    font-size: 25px;
+}
+
+
+/* BOTONES */
+
+#pricing .pricing-cta.btn {
+    --bs-btn-bg: var(--color-accent);
+    --bs-btn-color: var(--color-on-accent);
+    --bs-btn-border-color: var(--color-accent);
+
+    --bs-btn-hover-bg: var(--color-accent);
+    --bs-btn-hover-color: var(--color-on-accent);
+    --bs-btn-hover-border-color: var(--color-accent);
+
+    padding: 13px 20px;
+    border-radius: var(--radius-pill);
+    font-size: 14px;
+    font-weight: var(--font-bold);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+#pricing .pricing-cta.btn:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+
+/* ETIQUETA MÁS POPULAR */
+
+.pricing-badge {
+    padding: 8px 12px;
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-size: 10px;
+    font-weight: var(--font-bold);
+    border-radius: var(--radius-pill);
+}
+
+
+/* BENEFICIOS */
+
+.pricing-benefits-title {
+    color: var(--color-text);
+    font-size: 15px;
+}
+
+.pricing-list .list-group-item {
+    padding: 13px 0;
+    border-color: var(--color-border);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.pricing-list .list-group-item::before {
+    content: "✓";
+    margin-right: 10px;
+    color: var(--color-accent);
+    font-weight: var(--font-bold);
+}
+
+/*RESPONSIVE*/
 
 
 /* TABLETS Y PANTALLAS MEDIANAS */
@@ -928,7 +1174,7 @@ body {
         font-size: 15px;
     }
 
-    .menu-toggle:checked ~ .site-nav {
+    .menu-toggle:checked~.site-nav {
         display: block;
     }
 
